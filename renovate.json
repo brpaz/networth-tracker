@@ -1,21 +1,12 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "github>brpaz/renovate-config:nuxt"
-  ],
-  "ignoreDeps": [
-    "@playwright/test",
-    "playwright"
-  ],
+  "extends": ["github>brpaz/renovate-config:nuxt"],
+  "ignoreDeps": ["@playwright/test", "playwright"],
   "packageRules": [
     {
       "description": "h3 v1 must match the version Nitro 2 bundles (server handler tests run against it); hold majors until Nuxt moves to Nitro 3 / h3 v2",
-      "matchPackageNames": [
-        "h3"
-      ],
-      "matchUpdateTypes": [
-        "major"
-      ],
+      "matchPackageNames": ["h3"],
+      "matchUpdateTypes": ["major"],
       "enabled": false
     }
   ]
